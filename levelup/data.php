@@ -18,7 +18,7 @@ $developer = [
     'nim'        => '412025014',
     'course'     => 'Pemrograman Web I',
     'email'      => 'raffael.412025014@civitas.ukrida.ac.id',
-    'bio'        => 'Perubahan besar selalu dimulai dari langkah kecil yang dilakukan setiap hari.',
+    'bio'        => 'Yesaya 42 : 6',
     'instagram'  => 'https://www.instagram.com/raffaelbndc_?fqnt=N2ZjdnFueHV5bnVn',
 
 ];
