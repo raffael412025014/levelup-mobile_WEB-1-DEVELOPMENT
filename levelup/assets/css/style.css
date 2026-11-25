@@ -351,6 +351,8 @@ main {
   color: var(--muted);
   font-size: 17px;
   margin-bottom: 12px;
+  text-align: justify;
+
 }
 
 /* About: garis pemisah antara dua kolom */
@@ -358,12 +360,12 @@ main {
   background: var(--line);
 }
 
-/* About: bagian Tiga Prinsip Kami */
+/* About: bagian Empat Prinsip Kami */
 .principles-wrap {
   margin-top: 40px;
 }
 
-/* About: judul Tiga Prinsip Kami */
+/* About: judul Empat Prinsip Kami */
 .principles-wrap>h2 {
   font-size: 32px;
   font-weight: 600;
@@ -408,8 +410,9 @@ main {
 
 /* About: kotak logo di sisi kanan */
 .note {
-  position: absolute;
-  top: -64px;
+ position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
   right: 1.5%;
   width: 22.5%;
   height: 204px;
@@ -544,6 +547,7 @@ main {
   color: var(--muted);
   font-size: 17px;
   margin-bottom: 12px;
+  text-align: justify;
 }
 
 /* Habits: judul Kebiasaan Hari Ini */
@@ -914,6 +918,7 @@ body.dark {
   .note {
     display: block;
     position: static;
+    transform: no;
     width: 100%;
     height: 204px;
   }
@@ -944,6 +949,8 @@ body.dark {
   .habit-intro,
   .habit-panel {
     min-height: 0;
+  .habit-intro p {
+    text-align: center;
   }
 
   /* Goals: langkah menjadi dua kolom */

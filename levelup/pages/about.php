@@ -18,7 +18,7 @@
 </section>
 
 <section class="wide principles-wrap">
-  <h2>Tiga Prinsip Kami</h2>
+  <h2>Empat Prinsip Kami</h2>
   <div class="principles">
     <div class="note"><img src="assets/img/about.jpg" alt="Personal Growth"></div>
     <?php foreach ($principles as $i => $p): ?>
