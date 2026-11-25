@@ -708,6 +708,19 @@ dd {
 
 /* Responsive */
 @media (max-width: 767px) {
+
+  body {
+    text-align: center;
+  }
+
+  .header,
+  .nav,
+  .footer,
+  .habits-banner,
+  .reminder {
+    justify-content: center;
+  }
+
   .nav {
     display: flex;
     flex-wrap: wrap;
@@ -793,7 +806,7 @@ dd {
 
   .reminder {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     padding: 24px;
   }
 
@@ -808,6 +821,7 @@ dd {
 
   .portrait {
     max-width: 380px;
+    margin-inline: auto;
   }
 }
 
