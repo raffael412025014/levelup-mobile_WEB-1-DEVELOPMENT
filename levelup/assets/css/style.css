@@ -1,4 +1,6 @@
+/* Variabel warna: ubah di sini untuk mengganti warna seluruh web */
 :root {
+  --black: #000000;
   --ink: #10231a;
   --muted: #4d6157;
   --line: #cfe6d9;
@@ -12,10 +14,12 @@
   --gc: linear-gradient(135deg, #0a6e4a, #1fb36f);
 }
 
+/* Semua elemen: lebar dihitung termasuk padding dan border */
 * {
   box-sizing: border-box;
 }
 
+/* Dasar halaman: tanpa margin, font Inter, warna teks, jarak antarbaris */
 body {
   margin: 0;
   font-family: 'Inter', system-ui, sans-serif;
@@ -23,15 +27,18 @@ body {
   line-height: 1.5;
 }
 
+/* Hapus jarak bawaan browser pada judul dan paragraf */
 h1,h2,h3,h4,p {
   margin: 0;
 }
 
+/* Link: ikut warna teks sekitar, tanpa garis bawah */
 a {
   color: inherit;
   text-decoration: none;
 }
 
+/* Gambar: memenuhi kotaknya dan dipotong rapi (tidak gepeng) */
 img {
   display: block;
   width: 100%;
@@ -39,20 +46,24 @@ img {
   object-fit: cover;
 }
 
+/* Pembungkus header dan footer: lebar maks 1280px, di tengah */
 .container {
   width: min(1280px, 100% - 48px);
   margin-inline: auto;
 }
 
+/* Pembungkus isi halaman: lebar maks 1360px, di tengah */
 .wide {
   width: min(1360px, 100% - 32px);
   margin-inline: auto;
 }
 
+/* Area isi halaman: jarak kosong di bawah sebelum footer */
 main {
   padding-bottom: 72px;
 }
 
+/* Tulisan kecil hijau di atas judul (contoh: ARTICLES) */
 .label {
   font-size: 13px;
   font-weight: 600;
@@ -60,32 +71,39 @@ main {
   color: var(--green);
 }
 
+/* Versi putih untuk label di atas latar hijau (Pengingat) */
 .label.light {
   color: #ffffffd9;
 }
 
+/* Kalimat pengantar di bawah judul */
 .lead {
   font-size: 17px;
   color: var(--muted);
 }
 
+/* Kata yang disorot hijau pada judul Home */
 .hl {
   color: var(--green);
 }
 
+/* Gradasi hijau 1 (kartu pertama) */
 .c1 {
   background: var(--ga);
 }
 
+/* Gradasi hijau 2 (kartu kedua) */
 .c2 {
   background: var(--gb);
 }
 
+/* Gradasi hijau 3 (kartu ketiga) */
 .c3 {
   background: var(--gc);
 }
 
 /* Header & footer */
+/* Header: logo di kiri, menu di kanan, garis di bawah */
 .header {
   display: flex;
   align-items: center;
@@ -96,15 +114,18 @@ main {
   border-bottom: 1px solid var(--line);
 }
 
+/* Logo LEVELUP */
 .brand {
   font-size: 25px;
   font-weight: 600;
 }
 
+/* Titik hijau di belakang logo */
 .brand span {
   color: var(--green);
 }
 
+/* Link menu: lebar tetap 92px, warna abu */
 .nav a {
   display: inline-block;
   width: 92px;
@@ -114,10 +135,12 @@ main {
   position: relative;
 }
 
+/* Menu halaman yang sedang dibuka: warna lebih gelap */
 .nav a.active {
   color: var(--ink);
 }
 
+/* Garis hijau kecil di bawah menu yang aktif */
 .nav a.active::after {
   content: '';
   position: absolute;
@@ -129,6 +152,7 @@ main {
   background: var(--green);
 }
 
+/* Footer: dua teks kiri-kanan, garis di atas */
 .footer {
   display: flex;
   justify-content: space-between;
@@ -141,6 +165,7 @@ main {
 }
 
 /* Home */
+/* Home: kotak hero besar (gambar kiri, teks kanan) */
 .hero {
   margin-top: 17px;
   min-height: 385px;
@@ -153,12 +178,14 @@ main {
   align-items: center;
 }
 
+/* Home: bingkai gambar hero */
 .hero-art {
   aspect-ratio: 463 / 311;
   border-radius: 39px;
   overflow: hidden;
 }
 
+/* Home: judul besar hero */
 .hero h1 {
   font-size: clamp(30px, 3.1vw, 44px);
   line-height: 1.4;
@@ -166,14 +193,17 @@ main {
   margin: 14px 0;
 }
 
+/* Home: batas lebar kalimat pengantar hero */
 .hero .lead {
   max-width: 520px;
 }
 
+/* Home: bagian Start Your Journey */
 .journey {
   margin-top: 44px;
 }
 
+/* Home: judul Start Your Journey */
 .journey h2 {
   font-size: 36px;
   font-weight: 600;
@@ -181,6 +211,7 @@ main {
   margin-bottom: 22px;
 }
 
+/* Home: susunan 3 kartu (1 besar kiri, 2 kecil kanan) */
 .journey-grid {
   display: grid;
   grid-template-columns: 710fr 625fr;
@@ -189,6 +220,7 @@ main {
   min-height: 303px;
 }
 
+/* Home: kartu perjalanan (putih di atas hijau) */
 .jcard {
   position: relative;
   padding: 18px 30px;
@@ -196,17 +228,20 @@ main {
   color: #fff;
 }
 
+/* Home: kartu pertama setinggi dua baris */
 .jcard.c1 {
   grid-row: 1 / 3;
   padding: 30px 34px;
 }
 
+/* Home: nomor kartu (01, 02, 03) */
 .jnum {
   display: block;
   font-size: 15px;
   font-weight: 600;
 }
 
+/* Home: tulisan Explore more di pojok kanan atas kartu */
 .jmore {
   position: absolute;
   top: 16px;
@@ -215,6 +250,7 @@ main {
   font-weight: 600;
 }
 
+/* Home: judul kartu */
 .jcard h3 {
   font-size: 28px;
   font-weight: 600;
@@ -222,20 +258,24 @@ main {
   margin: 6px 0 8px;
 }
 
+/* Home: deskripsi kartu */
 .jcard p {
   font-size: 18px;
 }
 
+/* Home: judul kartu pertama (lebih besar) */
 .jcard.c1 h3 {
   font-size: 34px;
   margin: 14px 0 12px;
 }
 
+/* Home: deskripsi kartu pertama (lebih besar) */
 .jcard.c1 p {
   font-size: 22px;
 }
 
 /* Banner (hero tiap halaman) */
+/* Banner judul di tiap halaman (latar hijau muda) */
 .banner {
   margin-top: 17px;
   padding: 40px 56px;
@@ -243,6 +283,7 @@ main {
   background: var(--hero);
 }
 
+/* Judul di dalam banner */
 .banner h1 {
   font-size: clamp(30px, 4vw, 48px);
   font-weight: 600;
@@ -250,16 +291,19 @@ main {
   margin-top: 4px;
 }
 
+/* Kalimat pengantar di dalam banner */
 .banner .lead {
   margin-top: 10px;
   max-width: 760px;
 }
 
+/* Banner About: teks rata tengah */
 .center {
   text-align: center;
   padding: 26px 24px 30px;
 }
 
+/* Banner Habits: teks kiri, gambar kanan */
 .habits-banner {
   margin-top: 52px;
   min-height: 245px;
@@ -270,6 +314,7 @@ main {
   gap: 24px;
 }
 
+/* Gambar di banner Habits */
 .habits-banner img {
   width: 340px;
   max-width: 100%;
@@ -277,6 +322,7 @@ main {
   border-radius: 20px;
 }
 
+/* Banner Goals: lebih tinggi dan sudut lebih bulat */
 .goals-banner {
   min-height: 295px;
   border-radius: 40px;
@@ -284,6 +330,7 @@ main {
 }
 
 /* About */
+/* About: dua kolom teks dengan garis pemisah di tengah */
 .about-cols {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
@@ -291,6 +338,7 @@ main {
   margin-top: 36px;
 }
 
+/* About: judul tiap kolom */
 .about-cols h2 {
   font-size: 32px;
   font-weight: 600;
@@ -298,20 +346,24 @@ main {
   margin-bottom: 16px;
 }
 
+/* About: paragraf tiap kolom */
 .about-cols p {
   color: var(--muted);
   font-size: 17px;
   margin-bottom: 12px;
 }
 
+/* About: garis pemisah antara dua kolom */
 .divider {
   background: var(--line);
 }
 
+/* About: bagian Tiga Prinsip Kami */
 .principles-wrap {
   margin-top: 40px;
 }
 
+/* About: judul Tiga Prinsip Kami */
 .principles-wrap>h2 {
   font-size: 32px;
   font-weight: 600;
@@ -319,12 +371,14 @@ main {
   margin-bottom: 28px;
 }
 
+/* About: daftar kartu prinsip (susun ke bawah) */
 .principles {
   position: relative;
   display: grid;
   gap: 22px;
 }
 
+/* About: satu kartu prinsip (nomor, judul, deskripsi) */
 .principle {
   display: grid;
   grid-template-columns: 50px 230px 1fr;
@@ -336,19 +390,23 @@ main {
   color: #fff;
 }
 
+/* About: nama prinsip */
 .principle h3 {
   font-size: 22px;
   font-weight: 600;
 }
 
+/* About: deskripsi prinsip */
 .principle p {
   font-size: 15px;
 }
 
+/* About: nomor prinsip (01, 02, 03) */
 .pno {
   font-weight: 700;
 }
 
+/* About: kotak logo di sisi kanan */
 .note {
   position: absolute;
   top: -64px;
@@ -361,6 +419,7 @@ main {
 }
 
 /* Articles */
+/* Articles: kotak artikel utama (gambar kiri, teks kanan) */
 .featured {
   margin-top: 20px;
   padding: 30px 40px;
@@ -373,18 +432,21 @@ main {
   align-items: center;
 }
 
+/* Articles: bingkai gambar artikel utama */
 .featured-art {
   aspect-ratio: 370 / 204;
   border-radius: 18px;
   overflow: hidden;
 }
 
+/* Articles: judul artikel utama */
 .featured h2 {
   font-size: clamp(24px, 2.6vw, 36px);
   font-weight: 600;
   line-height: 1.2;
 }
 
+/* Articles: kategori artikel utama */
 .meta {
   margin: 10px 0 8px;
   font-size: 14px;
@@ -392,6 +454,7 @@ main {
   color: var(--forest);
 }
 
+/* Articles: judul More to Explore */
 .more-title {
   margin: 28px 0 16px;
   font-size: 18px;
@@ -399,12 +462,14 @@ main {
   letter-spacing: .04em;
 }
 
+/* Articles: susunan 3 kartu sejajar */
 .cards3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 44px;
 }
 
+/* Articles: satu kartu artikel (hijau, teks putih) */
 .acard {
   position: relative;
   min-height: 170px;
@@ -413,6 +478,7 @@ main {
   color: #fff;
 }
 
+/* Articles: kategori kecil di dalam kartu */
 .tag {
   font-size: 12px;
   font-weight: 600;
@@ -420,6 +486,7 @@ main {
   text-transform: uppercase;
 }
 
+/* Articles: judul kartu */
 .acard h4 {
   font-size: 22px;
   font-weight: 600;
@@ -427,10 +494,12 @@ main {
   margin: 6px 0 8px;
 }
 
+/* Articles: ringkasan kartu */
 .acard p {
   font-size: 14px;
 }
 
+/* Articles: tulisan More to explore di pojok kanan atas kartu */
 .amore {
   position: absolute;
   top: 24px;
@@ -440,6 +509,7 @@ main {
 }
 
 /* Habits */
+/* Habits: dua kotak berdampingan (intro dan daftar) */
 .habits-layout {
   display: grid;
   grid-template-columns: 515fr 810fr;
@@ -447,6 +517,7 @@ main {
   margin-top: 25px;
 }
 
+/* Habits: gaya kotak intro dan kotak daftar (garis dan sudut bulat) */
 .habit-intro,
 .habit-panel {
   min-height: 440px;
@@ -455,10 +526,12 @@ main {
   border-radius: 22px;
 }
 
+/* Habits: kotak intro berlatar hijau muda */
 .habit-intro {
   background: var(--soft);
 }
 
+/* Habits: judul kotak intro */
 .habit-intro h2 {
   font-size: 30px;
   font-weight: 600;
@@ -466,24 +539,28 @@ main {
   margin-bottom: 14px;
 }
 
+/* Habits: paragraf kotak intro */
 .habit-intro p {
   color: var(--muted);
   font-size: 17px;
   margin-bottom: 12px;
 }
 
+/* Habits: judul Kebiasaan Hari Ini */
 .habit-panel h2 {
   font-size: 28px;
   font-weight: 600;
   margin-bottom: 40px;
 }
 
+/* Habits: daftar kebiasaan dalam dua kolom */
 .habit-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 56px 28px;
 }
 
+/* Habits: satu baris kebiasaan (kotak centang dan tulisan) */
 .habit {
   position: relative;
   display: flex;
@@ -493,11 +570,13 @@ main {
   cursor: pointer;
 }
 
+/* Habits: sembunyikan checkbox asli (yang terlihat adalah .box) */
 .habit input {
   position: absolute;
   opacity: 0;
 }
 
+/* Habits: kotak centang buatan sendiri */
 .box {
   flex: 0 0 34px;
   height: 34px;
@@ -507,10 +586,12 @@ main {
   border-radius: 9px;
 }
 
+/* Habits: kotak menjadi hijau saat dicentang */
 .habit input:checked+.box {
   background: var(--green);
 }
 
+/* Habits: tanda centang putih saat dicentang */
 .habit input:checked+.box::after {
   content: '✓';
   color: #fff;
@@ -519,21 +600,25 @@ main {
 }
 
 /* Goals */
+/* Goals: kalimat pengantar di banner */
 .goals-banner .lead {
   max-width: 1100px;
   font-size: 18px;
 }
 
+/* Goals: bagian Empat Langkah */
 .steps-wrap {
   margin-top: 40px;
 }
 
+/* Goals: judul Empat Langkah dan Goal Planner */
 .steps-wrap>h2,
 .planner h2 {
   font-size: 32px;
   font-weight: 600;
 }
 
+/* Goals: empat kotak langkah sejajar */
 .steps {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -541,12 +626,14 @@ main {
   margin-top: 24px;
 }
 
+/* Goals: satu kotak langkah (garis tipis) */
 .step {
   padding: 22px 25px;
   border: 1.5px solid var(--line);
   border-radius: 16px;
 }
 
+/* Goals: angka besar hijau di dalam kotak */
 .snum {
   display: block;
   margin-bottom: 6px;
@@ -556,16 +643,19 @@ main {
   color: var(--green);
 }
 
+/* Goals: judul langkah */
 .step h3 {
   font-size: 24px;
   font-weight: 600;
   margin-bottom: 6px;
 }
 
+/* Goals: deskripsi langkah */
 .step p {
   color: var(--muted);
 }
 
+/* Goals: kotak Pengingat berlatar gradasi hijau */
 .reminder {
   margin-top: 34px;
   min-height: 165px;
@@ -579,6 +669,7 @@ main {
   gap: 24px;
 }
 
+/* Goals: judul Pengingat */
 .reminder h2 {
   max-width: 460px;
   margin-top: 10px;
@@ -586,6 +677,7 @@ main {
   font-weight: 600;
 }
 
+/* Goals: kutipan di kanan bawah Pengingat */
 .reminder blockquote {
   max-width: 300px;
   margin: 0;
@@ -593,16 +685,19 @@ main {
   text-align: right;
 }
 
+/* Goals: bagian Goal Planner */
 .planner {
   margin-top: 48px;
 }
 
+/* Goals: form isian dan tombol Tambah */
 .goal-form {
   display: flex;
   gap: 10px;
   margin-top: 18px;
 }
 
+/* Goals: kotak isian tujuan */
 .goal-form input {
   flex: 1;
   min-width: 0;
@@ -610,8 +705,11 @@ main {
   border: 1px solid var(--line);
   border-radius: 12px;
   font: inherit;
+  background: transparent;
+  color: var(--ink);
 }
 
+/* Semua tombol: hijau, sudut bulat, teks putih */
 button {
   padding: 12px 22px;
   border: 0;
@@ -623,6 +721,7 @@ button {
   cursor: pointer;
 }
 
+/* Goals: daftar tujuan yang ditambahkan */
 .goal-list {
   list-style: none;
   display: grid;
@@ -631,6 +730,7 @@ button {
   padding: 0;
 }
 
+/* Goals: satu tujuan dalam daftar */
 .goal-list li {
   padding: 14px 20px;
   border: 1.5px solid var(--line);
@@ -640,6 +740,7 @@ button {
 }
 
 /* Credit */
+/* Credit: foto kiri, profil kanan */
 .credit {
   display: grid;
   grid-template-columns: 465px 1fr;
@@ -649,29 +750,34 @@ button {
   padding-inline: 10px;
 }
 
+/* Credit: bingkai foto developer */
 .portrait {
   aspect-ratio: 465 / 470;
   border-radius: 28px;
   overflow: hidden;
 }
 
+/* Credit: judul The Developer */
 .credit h1 {
   font-size: clamp(34px, 4.4vw, 56px);
   font-weight: 600;
   line-height: 1.1;
 }
 
+/* Credit: kalimat pengantar */
 .credit .lead {
   max-width: 700px;
   margin: 14px 0 30px;
   font-size: 18px;
 }
 
+/* Credit: nama developer */
 .dev-name {
   font-size: 36px;
   font-weight: 600;
 }
 
+/* Credit: kotak profil */
 .bio-panel {
   margin-top: 22px;
   padding: 24px 30px;
@@ -680,11 +786,13 @@ button {
   background: var(--soft);
 }
 
+/* Credit: bio di dalam kotak profil */
 .bio-panel>p {
   color: var(--muted);
   margin-bottom: 14px;
 }
 
+/* Credit: data profil dalam dua kolom */
 .bio-panel dl {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -692,6 +800,7 @@ button {
   margin: 0;
 }
 
+/* Credit: label data (UNIVERSITAS, NIM, dll.) */
 dt {
   font-size: 12px;
   font-weight: 600;
@@ -700,19 +809,41 @@ dt {
   color: var(--green);
 }
 
+/* Credit: isi data (nama kampus, NIM, dll.) */
 dd {
   margin: 0;
   font-size: 15px;
   overflow-wrap: anywhere;
 }
 
+/* Tombol ikon bulan untuk ganti mode gelap */
+.theme {
+  background: none;
+  color: var(--ink);
+  padding: 4px 8px;
+}
+
+/*dark mode */
+/* Mode gelap: aktif saat body punya class dark (diganti lewat tombol .theme) */
+body.dark {
+  background: var(--black);
+  --ink: #e8f5ee;
+  --muted: #9db3a6;
+  --line: #27402f;
+  --soft: #111b15;
+  --hero: linear-gradient(115deg, #0d1f16, #12261a 55%, #0d2123);
+}
+
 /* Responsive */
+/* Layar ponsel dan tablet kecil (lebar 767px ke bawah) */
 @media (max-width: 767px) {
 
+  /* Semua teks rata tengah */
   body {
     text-align: center;
   }
 
+  /* Bagian flexbox ikut ke tengah */
   .header,
   .nav,
   .footer,
@@ -721,16 +852,19 @@ dd {
     justify-content: center;
   }
 
+  /* Menu boleh turun ke baris berikutnya */
   .nav {
     display: flex;
     flex-wrap: wrap;
   }
 
+  /* Link menu selebar tulisannya */
   .nav a {
     width: auto;
     padding-right: 12px;
   }
 
+  /* Home: hero jadi satu kolom */
   .hero {
     grid-template-columns: 1fr;
     padding: 28px;
@@ -738,6 +872,7 @@ dd {
     border-radius: 44px;
   }
 
+  /* Semua susunan kolom jadi satu kolom (ditumpuk ke bawah) */
   .journey-grid,
   .about-cols,
   .featured,
@@ -747,29 +882,35 @@ dd {
     grid-template-columns: 1fr;
   }
 
+  /* Home: tinggi baris kartu otomatis */
   .journey-grid {
     grid-template-rows: auto;
   }
 
+  /* Home: kartu pertama tidak lagi setinggi dua baris */
   .jcard.c1 {
     grid-row: auto;
     min-height: 220px;
   }
 
+  /* Home: Explore more pindah ke dalam alur teks */
   .jmore {
     position: static;
     display: block;
     font-size: 15px;
   }
 
+  /* About: pemisah jadi garis mendatar */
   .divider {
     height: 1px;
   }
 
+  /* About: kartu prinsip selebar penuh */
   .principle {
     width: 100%;
   }
 
+  /* About: logo pindah ke dalam alur, selebar penuh */
   .note {
     display: block;
     position: static;
@@ -777,78 +918,95 @@ dd {
     height: 204px;
   }
 
+  /* Articles: jarak dan padding artikel utama lebih kecil */
   .featured {
     gap: 20px;
     padding: 22px;
   }
 
+  /* Articles: jarak antarkartu lebih kecil */
   .cards3 {
     gap: 16px;
   }
 
+  /* Banner: padding lebih kecil */
   .banner {
     padding: 30px 24px;
   }
 
+  /* Habits: banner tidak terlalu tinggi */
   .habits-banner {
     margin-top: 17px;
     min-height: 0;
   }
 
+  /* Habits: tinggi kotak mengikuti isi */
   .habit-intro,
   .habit-panel {
     min-height: 0;
   }
 
+  /* Goals: langkah menjadi dua kolom */
   .steps {
     grid-template-columns: 1fr 1fr;
   }
 
+  /* Goals: Pengingat disusun ke bawah dan di tengah */
   .reminder {
     flex-direction: column;
     align-items: center;
     padding: 24px;
   }
 
+  /* Goals: kutipan Pengingat selebar penuh */
   .reminder blockquote {
     max-width: none;
     text-align: left;
   }
 
+  /* Credit: padding samping dihapus */
   .credit {
     padding-inline: 0;
   }
 
+  /* Credit: foto dibatasi 380px dan di tengah */
   .portrait {
     max-width: 380px;
     margin-inline: auto;
   }
 }
 
+/* Layar ponsel kecil (lebar 560px ke bawah) */
 @media (max-width: 560px) {
 
+  /* Habits, langkah Goals, dan profil Credit jadi satu kolom */
   .habit-grid,
   .steps,
   .bio-panel dl {
     grid-template-columns: 1fr;
   }
 
+  /* Habits: jarak antarkebiasaan lebih kecil */
   .habit-grid {
     gap: 28px;
   }
 
+  /* About: kartu prinsip memakai dua kolom (nomor dan isi) */
   .principle {
     grid-template-columns: 36px 1fr;
   }
 
+  /* About: deskripsi prinsip memenuhi lebar kartu */
   .principle p {
     grid-column: 1 / 3;
   }
 
+  /* Goals: kotak isian dan tombol ditumpuk ke bawah */
   .goal-form {
     flex-direction: column;
   }
 
+  /* Footer: dua teks ditumpuk ke bawah */
   .footer {
     flex-direction: column;
   }
