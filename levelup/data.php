@@ -13,14 +13,10 @@ $nav = [
 // Profil developer (halaman Credit). Foto: assets/img/developer.jpg
 $developer = [
     'name'       => 'Raffael Benediktus Lolaroh',
-    'university' => 'Universitas Kristen Krida Wacana (UKRIDA)',
-    'major'      => 'Informatika',
-    'nim'        => '412025014',
-    'course'     => 'Pemrograman Web I',
-    'email'      => 'raffael.412025014@civitas.ukrida.ac.id',
     'bio'        => 'Yesaya 42 : 6',
     'instagram'  => 'https://www.instagram.com/raffaelbndc_?fqnt=N2ZjdnFueHV5bnVn',
-
+    'whatsapp'   => 'https://wa.me/6285779109133',
+    'github'     => 'https://github.com/raffael412025014'
 ];
 
 // Artikel pertama menjadi artikel utama (featured)
@@ -29,8 +25,8 @@ $articles = [
      'excerpt' => 'Teori lawas bahwa manusia hanya butuh 21 hari atau 3 minggu untuk mengubah dan membentuk sebuah kebiasaan dipatahkan penelitian baru-baru ini.',
      'url' => 'https://www.detik.com/edu/detikpedia/d-6691589/teori-21-hari-dipatahkan-lalu-berapa-lama-kebiasaan-bisa-terbentuk' ],
     ['title' => 'Kekuatan Perbaikan 1% Setiap Hari', 'category' => 'Motivasi',
-     'excerpt' => 'Sebelum membahas cara membahagiakan diri sendiri, kamu perlu tahu nih kenapa hal ini perlu dilakukan.',
-     'url' => 'hhttps://www.alodokter.com/10-cara-membahagiakan-diri-sendiri-yang-patut-kamu-coba'],
+     'excerpt' => 'Seringkali cara Anda berpikir tentang diri Anda berbeda dengan kenyataan. Bagaimana Anda memandang diri Anda sendiri sangat tergantung pada Anda! Akibatnya, Anda bisa memiliki citra yang jauh lebih negatif tentang diri Anda.',
+     'url' => 'https://www.alwujud.com/id/self-confidence/?gad_source=1&gad_campaignid=23552344778&gbraid=0AAAAADAABRdyfH-cEpz0FzieD0SR0U-yp&gclid=Cj0KCQiAiJXYBhD_ARIsAAx2AHkP6tATwaddR6Grl16uivoi0n2nGfAXq3lwat2pWeebHjs2vkkhR9waAuE0EALw_wcB'],
     ['title' => 'Aturan Dua Menit untuk Mengalahkan Menunda', 'category' => 'Produktivitas',
      'excerpt' => 'Bagian tersulit dari kebiasaan baru adalah memulainya. Kecilkan langkah pertama hingga cukup dua menit.',
      'url' => 'https://www.generali.co.id/id/healthyliving/healthy-wealth/cara-menghindari-menunda-nunda-pekerjaan'],
