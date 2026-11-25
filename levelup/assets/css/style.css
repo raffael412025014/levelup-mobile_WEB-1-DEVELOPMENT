@@ -120,11 +120,6 @@ main {
   font-weight: 600;
 }
 
-/* Titik hijau di belakang logo */
-.brand span {
-  color: var(--green);
-}
-
 /* Link menu: lebar tetap 92px, warna abu */
 .nav a {
   display: inline-block;
