@@ -2,7 +2,7 @@
   <div class="portrait"><img src="assets/img/developer.jpg" alt="Foto <?= e($developer['name']) ?>"></div>
   <div>
     <h1>The Developer</h1>
-    <p class="lead">Website LEVELUP dirancang dan dikembangkan secara mandiri sebagai Final Project untuk mata kuliah Pemrograman Web 1.</p>
+    <p class="lead">Website LEVELUP dibuat untuk keperluan Ujian Akhir Semester dalam Mata Kuliah Pemrograman Web 1.</p>
     <h2 class="dev-name"><?= e($developer['name']) ?></h2>
     <div class="bio-panel">
       <p><?= e($developer['bio']) ?></p>
