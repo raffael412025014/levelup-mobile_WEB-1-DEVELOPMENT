@@ -406,6 +406,7 @@ main {
 }
 
 .acard {
+  position: relative;
   min-height: 170px;
   padding: 24px 26px;
   border-radius: 18px;
@@ -428,6 +429,14 @@ main {
 
 .acard p {
   font-size: 14px;
+}
+
+.amore {
+  position: absolute;
+  top: 24px;
+  right: 26px;
+  font-size: 12px;
+  font-weight: 600;
 }
 
 /* Habits */
@@ -507,11 +516,6 @@ main {
   color: #fff;
   font-size: 20px;
   font-weight: 700;
-}
-
-.habit input:focus-visible+.box {
-  outline: 2px solid var(--forest);
-  outline-offset: 2px;
 }
 
 /* Goals */
@@ -702,24 +706,6 @@ dd {
   overflow-wrap: anywhere;
 }
 
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 16px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.chips li {
-  padding: 5px 14px;
-  border-radius: 999px;
-  background: var(--green);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-}
-
 /* Responsive */
 @media (max-width: 767px) {
   .nav {
@@ -767,11 +753,8 @@ dd {
     height: 1px;
   }
 
-  .principle,
-  .p2,
-  .p3 {
+  .principle {
     width: 100%;
-    margin-left: 0;
   }
 
   .note {
@@ -806,7 +789,6 @@ dd {
 
   .steps {
     grid-template-columns: 1fr 1fr;
-    gap: 15px;
   }
 
   .reminder {
