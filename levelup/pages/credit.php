@@ -9,7 +9,8 @@
     <div class="bio-panel">
       <p><?= e($developer['bio']) ?></p>
       <dl>
-        <div><dt>Universitas</dt><dd><i class="bi bi-mortarboard-fill"></i> Universitas Kristen Krida Wacana (UKRIDA)</dd></div>
+        <div><dt>Universitas</dt><dd><a href="<?= e($developer['uni']) ?>" target="_blank" rel="noopener">
+          <i class="bi bi-mortarboard-fill"></i> Universitas Kristen Krida Wacana (UKRIDA)</a></dd></div>
         <div><dt>Program Studi</dt><dd><i class="bi bi-android"></i> Informatika</dd></div>
         <div><dt>NIM</dt><dd><i class="bi bi-database"></i> 412025014</dd></div>
         <div><dt>Mata Kuliah</dt><dd><i class="bi bi-wallet-fill"></i> Pemrograman Web 1</dd></div>

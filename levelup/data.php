@@ -13,6 +13,7 @@ $nav = [
 // Profil developer (halaman Credit). Foto: assets/img/developer.jpg
 $developer = [
     'name'       => 'Raffael Benediktus Lolaroh',
+    'uni'        => 'https://www.ukrida.ac.id/web/',
     'bio'        => 'Yesaya 42 : 6',
     'instagram'  => 'https://www.instagram.com/raffaelbndc_?fqnt=N2ZjdnFueHV5bnVn',
     'whatsapp'   => 'https://wa.me/6285779109133',
