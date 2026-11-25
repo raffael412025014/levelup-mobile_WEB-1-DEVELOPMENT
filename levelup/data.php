@@ -29,13 +29,13 @@ $articles = [
      'excerpt' => 'Teori lawas bahwa manusia hanya butuh 21 hari atau 3 minggu untuk mengubah dan membentuk sebuah kebiasaan dipatahkan penelitian baru-baru ini.',
      'url' => 'https://www.detik.com/edu/detikpedia/d-6691589/teori-21-hari-dipatahkan-lalu-berapa-lama-kebiasaan-bisa-terbentuk' ],
     ['title' => 'Kekuatan Perbaikan 1% Setiap Hari', 'category' => 'Motivasi',
-     'excerpt' => 'Jika kamu membaik 1% setiap hari selama setahun, hasilnya hampir 38 kali lipat. Matematika sederhana di balik langkah kecil.',
-     'url' => 'https://www.alwujud.com/id/self-confidence/?utm_source=google&utm_medium=cpc&utm_campaign=OH_ID-Begin-Themas&gad_source=1&gad_campaignid=20272446619&gbraid=0AAAAADAABRenekDM9DmI-N68E3mvBhn7E&gclid=Cj0KCQiAiJXYBhD_ARIsAAx2AHnbC-Td1L_lsQCyVFOKRhXV9nRpDsgaXWbvirs7NKFpI_29_jdfaoYaAjthEALw_wcB'],
+     'excerpt' => 'Sebelum membahas cara membahagiakan diri sendiri, kamu perlu tahu nih kenapa hal ini perlu dilakukan.',
+     'url' => 'hhttps://www.alodokter.com/10-cara-membahagiakan-diri-sendiri-yang-patut-kamu-coba'],
     ['title' => 'Aturan Dua Menit untuk Mengalahkan Menunda', 'category' => 'Produktivitas',
      'excerpt' => 'Bagian tersulit dari kebiasaan baru adalah memulainya. Kecilkan langkah pertama hingga cukup dua menit.',
      'url' => 'https://www.generali.co.id/id/healthyliving/healthy-wealth/cara-menghindari-menunda-nunda-pekerjaan'],
     ['title' => 'Teknik Pomodoro: Fokus 25 Menit, Istirahat 5', 'category' => 'Fokus',
-     'excerpt' => 'Metode sederhana dari Francesco Cirillo untuk menjaga fokus tanpa kelelahan.',
+     'excerpt' => 'Metode sederhana yang kini semakin populer untuk meningkatkan fokus dan produktivitas belajar atau bekerja.',
      'url' => 'https://www.alodokter.com/teknik-pomodoro-cara-efektif-tingkatkan-fokus-dan-produktivitas'],
 ];
 
