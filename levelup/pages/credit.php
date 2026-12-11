@@ -23,5 +23,6 @@
          <i class="bi bi-github"></i> Raffael</a></dd></div>
       </dl>
     </div>
+  <section class="wide credit" style="margin-bottom: 150px;">
   </div>
 </section>

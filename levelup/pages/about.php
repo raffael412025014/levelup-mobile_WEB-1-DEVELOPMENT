@@ -9,6 +9,7 @@
     <p>Banyak orang ingin berubah, tetapi berhenti karena targetnya terlalu besar dan terasa jauh. LEVELUP hadir untuk menunjukkan bahwa perubahan tidak harus dramatis. Cukup mulai dari langkah kecil yang bisa dilakukan hari ini.</p>
     <p>Kami percaya pertumbuhan pribadi adalah proses harian: membaca, mencatat, mencoba, dan mengulang. Situs ini dirancang sebagai teman perjalanan yang ringan dan menyenangkan.</p>
   </div>
+  
   <div class="divider"></div>
   <div>
     <h2>Apa yang Kamu Dapatkan?</h2>
@@ -22,7 +23,7 @@
   <div class="principles">
     <div class="note"><img src="assets/img/about.jpg" alt="Personal Growth"></div>
     <?php foreach ($principles as $i => $p): ?>
-      <div class="principle p<?= $i% 3 + 1 ?> c<?= $i% 3 + 1 ?>">
+      <div class="principle p<?= $i% 4 + 1 ?> c<?= $i% 4 + 1 ?>">
         <span class="pno"><?= e($p[0]) ?></span>
         <h3><?= e($p[1]) ?></h3>
         <p><?= e($p[2]) ?></p>

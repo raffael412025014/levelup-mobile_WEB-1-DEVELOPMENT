@@ -21,7 +21,7 @@
   <h3 class="more-title">MORE TO EXPLORE</h3>
   <div class="cards3">
     <?php foreach (array_slice($articles, 1) as $i => $a): ?>
-      <div class="acard c<?= $i % 3 + 1 ?>">
+      <div class="acard c<?= $i % 4 + 1 ?>">
         <span class="tag"><?= e($a['category']) ?></span>
         <a class="amore" href="<?= e($a['url']) ?>" target="_blank" rel="noopener">More to explore →</a>
         <h4><?= e($a['title']) ?></h4>

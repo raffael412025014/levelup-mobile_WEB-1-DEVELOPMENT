@@ -12,6 +12,7 @@
   --ga: linear-gradient(135deg, #0f9d58, #3ccf85);
   --gb: linear-gradient(135deg, #0b8a6e, #2fc79a);
   --gc: linear-gradient(135deg, #0a6e4a, #1fb36f);
+  --gd: linear-gradient(135deg, #07b06a, #e48cce);
 }
 
 /* Semua elemen: lebar dihitung termasuk padding dan border */
@@ -102,6 +103,11 @@ main {
   background: var(--gc);
 }
 
+/*Gradasi 4 (kartu keempat) */
+.c4 {
+  background: var(--gd);
+}
+
 /* Header & footer */
 /* Header: logo di kiri, menu di kanan, garis di bawah */
 .header {
@@ -169,12 +175,14 @@ main {
   background: var(--hero);
   display: grid;
   grid-template-columns: minmax(260px, 463px) 1fr;
+  /*grid-template-columns: 1fr minmax(260px, 463px);*/          /*untuk gambar ke kanan dan teks ke kiri*/
   gap: 70px;
   align-items: center;
 }
 
 /* Home: bingkai gambar hero */
 .hero-art {
+ /* order: 2;    */               /*Gambar di kanan*/
   aspect-ratio: 463 / 311;
   border-radius: 39px;
   overflow: hidden;
@@ -209,10 +217,17 @@ main {
 /* Home: susunan 3 kartu (1 besar kiri, 2 kecil kanan) */
 .journey-grid {
   display: grid;
-  grid-template-columns: 710fr 625fr;
+  /*grid-template-columns: 1fr ;
+  grid-auto-columns: 1fr 1fr;*/
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 626fr 710fr;
   grid-template-rows: 151fr 144fr;
   gap: 8px;
-  min-height: 303px;
+  min-height: 100px;
+  width: 100%;
+  margin-right: auto;
+  position: relative;
+  /*left: -20px*/
 }
 
 /* Home: kartu perjalanan (putih di atas hijau) */
@@ -223,11 +238,18 @@ main {
   color: #fff;
 }
 
-/* Home: kartu pertama setinggi dua baris */
+/* Home: kartu pertama setinggi dua baris di kiri*/
 .jcard.c1 {
   grid-row: 1 / 3;
   padding: 30px 34px;
 }
+
+/* Home: kartu pertama setinggi dua baris, di kolom kanan */
+/*.jcard.c1 {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  padding: 30px 34px;
+}*/
 
 /* Home: nomor kartu (01, 02, 03) */
 .jnum {
@@ -244,6 +266,12 @@ main {
   font-size: 18px;
   font-weight: 600;
 }
+
+/*agar ada garis di bagian explore more*/
+/*.jmore:hover,
+.amore:hover {
+  text-decoration: underline;
+}*/
 
 /* Home: judul kartu */
 .jcard h3 {
@@ -324,7 +352,7 @@ main {
   padding-top: 52px;
 }
 
-/* About */
+/* hero */
 /* About: dua kolom teks dengan garis pemisah di tengah */
 .about-cols {
   display: grid;
@@ -372,6 +400,7 @@ main {
 .principles {
   position: relative;
   display: grid;
+  /*grid-template-columns: repeat(2, 1fr);*/               /*untuk mengubah daftar menjadi sejajar atau sebaris*/
   gap: 22px;
 }
 
@@ -379,9 +408,11 @@ main {
 .principle {
   display: grid;
   grid-template-columns: 50px 230px 1fr;
+  /*grid-template-columns: 40px 140px 1fr;*/     /*sebelumnya 50px 230px 1fr, agar dia menjadi sejajar atau sebarus dikecilkan agar muat di kolom */
   gap: 20px;
   align-items: center;
-  width: 72%;
+  width: 72%;                                         /*jika daftar prinsip ingin sejajar atau sebaris ubah menjadi 100%*/
+  /*margin-left: auto;*/      /*untuk membuat tulisan ke kiri*/
   padding: 24px 30px;
   border-radius: 18px;
   color: #fff;
@@ -405,12 +436,14 @@ main {
 
 /* About: kotak logo di sisi kanan */
 .note {
- position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  right: 1.5%;
+ position: absolute;            /*jika daftar ingin sebaris atau sejajar ubah menjadi static*/
+  top: 50%;                       /*jika daftar ingin sebaris atau sejajar tidak perlu menggunakan ini*/
+  transform: translateY(-50%);        /*jika daftar ingin sebaris atau sejajar ubah menjadi none*/
+  /*grid-column: 1 / -1; */      /* ketika ingin daftar menjadi sebaris atau sejajar TAMBAHKAN: logo selebar semua kolom, kartu mulai dari baris berikutnya */
+  right: 1.5%;       /*untuk menggeser kartu ke kiri atau kanan, jika daftar ingin sebaris atau sejajar tidak perlu menggunakan ini*/
   width: 22.5%;
   height: 204px;
+  margin: 0 auto 22px;       /* untuk membuat daftar menjadi sejajar atau sebaris di tengah, jarak ke kartu di bawah */
   border: 1.5px solid var(--line);
   border-radius: 18px;
   overflow: hidden;
@@ -742,15 +775,17 @@ button {
 /* Credit: foto kiri, profil kanan */
 .credit {
   display: grid;
-  grid-template-columns: 465px 1fr;
+  grid-template-columns: 465px 1fr;                         /*jika ingin fotonya di kanan dan tulisan di kiri maka dibalik saja*/
   gap: 60px;
   align-items: start;
   margin-top: 48px;
+  margin-bottom: 800;      /*footernya makin turun atau naik*/
   padding-inline: 10px;
 }
 
 /* Credit: bingkai foto developer */
 .portrait {
+  /*order: 2;*/                                     /*foto di kanan dan foto tampil setelah teks*/
   aspect-ratio: 465 / 470;
   border-radius: 28px;
   overflow: hidden;
@@ -777,7 +812,7 @@ button {
 }
 
 /* Credit: kotak profil */
-.bio-panel {
+.bio-panel\ {
   margin-top: 22px;
   padding: 24px 30px;
   border: 1.5px solid var(--line);
@@ -815,6 +850,16 @@ dd {
   overflow-wrap: anywhere;
 }
 
+/* Tombol garis 3 (hamburger): disembunyikan di desktop, tampil di ponsel */
+.menu-btn {
+  display: none;
+  background: none;
+  color: var(--ink);
+  padding: 4px 8px;
+  font-size: 30px;
+  line-height: 1;
+}
+
 /* Tombol ikon bulan untuk ganti mode gelap */
 .theme {
   background: none;
@@ -842,25 +887,52 @@ body.dark {
     text-align: center;
   }
 
-  /* Bagian flexbox ikut ke tengah */
-  .header,
-  .nav,
+  /*agar tetap menjadi ke bawah saat di tampilan HP*/
+  /*.principles {
+    grid-template-columns: 1fr;
+  }*/
+
+    /* Bagian flexbox ikut ke tengah */
   .footer,
   .habits-banner,
   .reminder {
     justify-content: center;
   }
 
-  /* Menu boleh turun ke baris berikutnya */
-  .nav {
-    display: flex;
-    flex-wrap: wrap;
+  /* Header: logo di kiri, tombol garis 3 di kanan atas */
+  .header {
+    justify-content: space-between;
   }
 
-  /* Link menu selebar tulisannya */
+  /* Tombol garis 3 tampil di ponsel */
+  .menu-btn {
+    display: block;
+  }
+
+  /* Menu disembunyikan, muncul saat tombol diklik (class open) */
+  .nav {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  /* Link menu selebar penuh, ditumpuk ke bawah */
   .nav a {
-    width: auto;
-    padding-right: 12px;
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+  }
+
+  /* Garis hijau menu aktif di tengah */
+  .nav a.active::after {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 4px;
   }
 
   /* Home: hero jadi satu kolom */
@@ -887,16 +959,23 @@ body.dark {
   }
 
   /* Home: kartu pertama tidak lagi setinggi dua baris */
-  .jcard.c1 {
-    grid-row: auto;
+  /*jcard.c1 {
+    /*grid-row: auto;
     min-height: 220px;
-  }
+  }*/
 
   /* Home: Explore more pindah ke dalam alur teks */
   .jmore {
     position: static;
     display: block;
     font-size: 15px;
+  }
+
+     /* Articles: kategori rata kiri dan diberi ruang kosong di kanan, supaya More to explore di pojok kanan atas tidak menabrak */
+  .tag {
+    display: block;
+    text-align: left;
+    padding-right: 130px;
   }
 
   /* About: pemisah jadi garis mendatar */
@@ -975,6 +1054,7 @@ body.dark {
 
   /* Credit: foto dibatasi 380px dan di tengah */
   .portrait {
+    order: 0;               /*kembalikan foto seperti semula*/
     max-width: 380px;
     margin-inline: auto;
   }

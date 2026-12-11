@@ -19,15 +19,24 @@
 <body>
 <header class="container header">
   <a class="brand" href="index.php?page=home">LEVELUP<span>.</span></a>
+
+   <!-- TOMBOL GARIS 3: tambahkan di sini -->
+  <button class="menu-btn" aria-label="Menu"
+    onclick="document.querySelector('.nav').classList.toggle('open')">
+    <i class="bi bi-list"></i>
+  </button>
+
   <nav class="nav">
     <?php foreach ($nav as $key => $label): ?>
-      <a href="index.php?page=<?= $key ?>"<?= $page === $key ? ' class="active"' : '' ?>><?= $label ?></a>
+      <a href="index.php?page=<?= $key ?>"
+      <?= $page === $key ? ' class="active"' : '' ?>>
+      <?= $label ?>
+    </a>
     <?php endforeach; ?>
-    <button class="theme" onclick="document.body.classList.toggle('dark')"><i class="bi bi-moon-stars-fill"></i></button>
-  </nav>
-</header>
-<main>
-</header>
+    <button class="theme" onclick="document.body.classList.toggle('dark'); 
+  localStorage.setItem('dark', document.body.classList.contains('dark'))">
+    <i class="bi bi-moon-stars-fill"></i></button>
+  </button>
   </nav>
 </header>
 <main>
